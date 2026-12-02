@@ -91,6 +91,19 @@
             </div>
             
 
+            <div class="song" onclick="addToQueueAndPlay('songs/cien punto tres.wav', 'Cien Punto Tres')" data-src="songs/cien punto tres.wav">
+              <h2>Cien Punto Tres <span class="song-time">(0:49)</span></h2>
+              <button class="download-btn" onclick="event.stopPropagation(); downloadSong('songs/cien punto tres.wav')">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                  <polyline points="7 10 12 15 17 10"></polyline>
+                  <line x1="12" y1="15" x2="12" y2="3"></line>
+                </svg>
+              </button>
+              <button class="add-to-queue-btn" onclick="event.stopPropagation(); addToQueue('songs/cien punto tres.wav', 'Cien Punto Tres')">+</button>
+            </div>
+            
+
             <div class="song" onclick="addToQueueAndPlay('songs/context.wav', 'Context')" data-src="songs/context.wav">
               <h2>Context <span class="song-time">(0:37)</span></h2>
               <button class="download-btn" onclick="event.stopPropagation(); downloadSong('songs/context.wav')">
